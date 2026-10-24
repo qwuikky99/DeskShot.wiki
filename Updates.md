@@ -20,6 +20,7 @@ The Update Update brought some major & minor changes to the game, those include:
 
 ## v0.1.0 - The Beta Release
 *Main article: [v0.1.0 - The Beta Release](https://github.com/qwuikky99/DeskShot/wiki/v0.1.0-%E2%80%90-The-Beta-Release)*
+
 The Beta Release brought the basic skeleton of the game:
 
 - Shooting
