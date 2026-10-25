@@ -16,6 +16,7 @@ Some enemies have unique behaviours when enraged, such as Sneakies, who stop cha
 ## Enemies
 ### Normal
 ![Animated Normal sprite.](https://github.com/qwuikky99/DeskShot/blob/main/wiki_assets/Normal_Anim.gif?raw=true)
+
 Normal is the baseline to every enemy. A Normal appears as a black blob with an angry face.
 
 |Property         |Value |
@@ -29,6 +30,7 @@ Normal is the baseline to every enemy. A Normal appears as a black blob with an 
 
 ### Slow
 ![Animated Slow sprite.](https://github.com/qwuikky99/DeskShot/blob/main/wiki_assets/Slow_Anim.gif?raw=true)
+
 Slows are a deviation from Normals, distinguished by their red appearance, squinted eyes and slower movement.
 
 |Property         |Value                                      |
@@ -42,6 +44,7 @@ Slows are a deviation from Normals, distinguished by their red appearance, squin
 
 ### Speedy
 ![Animated Speedy sprite.](https://github.com/qwuikky99/DeskShot/blob/main/wiki_assets/Speedy_Anim.gif?raw=true)
+
 Speedies are the opposite to Slows, distinguished by their smaller sprite and hitbox, blue appearance, smile and faster movement.
 
 |Property         |Value                                      |
@@ -55,6 +58,7 @@ Speedies are the opposite to Slows, distinguished by their smaller sprite and hi
 
 ### Sneaky
 ![Animated Sneaky sprite.](https://github.com/qwuikky99/DeskShot/blob/main/wiki_assets/Sneaky_Anim.gif?raw=true)
+
 Sneakies are, as of writing this, the only blobs with a special ability. Distinguished by their green appearance, mischievous face and changing visibility.
 
 |Property         |Value                                        |
